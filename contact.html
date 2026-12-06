@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contactez-nous</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">Travel Explorer</div>
+
+      <div class="links">
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos de nous</a>
+        <a href="contact.html">Contactez-nous</a>
+      </div>
+    </nav>
+
+    <section class="contact-section">
+      <h1>Contactez-nous</h1>
+
+      <p>Une question ? Envoyez-nous un message.</p>
+
+      <form id="contactForm">
+        <label for="name">Nom</label>
+        <input type="text" id="name" placeholder="Votre nom" required />
+
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="Votre adresse email"
+          required
+        />
+
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          rows="6"
+          placeholder="Votre message..."
+          required
+        ></textarea>
+
+        <button type="submit">Soumettre</button>
+      </form>
+
+      <p id="contactResult"></p>
+    </section>
+
+    <footer>
+      <p>© 2026 Travel Explorer - Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

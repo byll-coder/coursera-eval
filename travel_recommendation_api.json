@@ -1,0 +1,46 @@
+
+{
+    "beaches": [
+      {
+        "id": 1,
+        "name": "Bora Bora",
+        "imageUrl": "image/image copy.png",
+        "description": "Bora Bora est une destination paradisiaque connue pour ses eaux turquoise et ses plages magnifiques."
+      },
+      {
+        "id": 2,
+        "name": "Maldives",
+        "imageUrl": "image/image.png",
+        "description": "Les Maldives offrent des plages de sable blanc et des paysages tropicaux exceptionnels."
+      }
+    ],
+    "temples": [
+      {
+        "id": 3,
+        "name": "Angkor Wat",
+        "imageUrl": "image/image copy 3.png",
+        "description": "Angkor Wat est un magnifique complexe de temples historiques situé au Cambodge."
+      },
+      {
+        "id": 4,
+        "name": "Temple de Kyoto",
+        "imageUrl": "image/image copy 2.png",
+        "description": "Kyoto abrite de magnifiques temples japonais entourés de jardins traditionnels."
+      }
+    ],
+    "countries": [
+      {
+        "id": 5,
+        "name": "Japon",
+        "imageUrl": "image/image copy 4.png",
+        "description": "Le Japon est un pays fascinant qui mélange traditions anciennes et technologies modernes."
+      },
+      {
+        "id": 6,
+        "name": "Italie",
+        "imageUrl": "image/image copy 5.png",
+        "description": "L'Italie est célèbre pour son histoire, son architecture, sa gastronomie et ses paysages."
+      }
+    ]
+  }
+  

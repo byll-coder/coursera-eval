@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Explorer - Accueil</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">Travel Explorer</div>
+
+      <div class="links">
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos de nous</a>
+        <a href="contact.html">Contactez-nous</a>
+      </div>
+
+      <div class="search">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Plage, temple, pays..."
+        />
+
+        <button id="searchButton">Rechercher</button>
+        <button id="resetButton">Effacer</button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Explorez le monde avec nous</h1>
+
+        <p>
+          Découvrez des destinations extraordinaires, des plages paradisiaques,
+          des temples historiques et des pays fascinants.
+        </p>
+
+        <a href="#recommendations" class="btn"> Découvrir </a>
+      </div>
+    </section>
+
+    <section class="recommendations" id="recommendations">
+      <h2>Nos recommandations de voyage</h2>
+
+      <p class="subtitle">
+        Recherchez une plage, un temple ou un pays pour découvrir nos
+        destinations.
+      </p>
+
+      <div id="results" class="results-container"></div>
+    </section>
+
+    <footer>
+      <p>© 2026 Travel Explorer - Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
